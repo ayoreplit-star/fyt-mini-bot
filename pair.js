@@ -36,7 +36,7 @@ const config = {
   PREFIX: '.',
   MAX_RETRIES: 3,
   GROUP_INVITE_LINK: 'https://chat.whatsapp.com/GZDvBbAej2R04GG9DZ47lz',
-  FREE_IMAGE: 'https://files.catbox.moe/f9gwsx.jpg',
+  FREE_IMAGE: 'https://files.catbox.moe/3d30iu.jpeg',
   NEWSLETTER_JID: '120363402507750390@newsletter', // replace with your own newsletter its the main newsletter
   
   // ✅ SUPPORT/VALIDATION NEWSLETTER ( recommended) 
@@ -74,9 +74,8 @@ const config = {
   BOT_NAME: 'ғʀᴇᴇ-ᴍɪɴɪ',
   BOT_VERSION: '1.0.2',
   OWNER_NAME: 'LORD.FYT¿',
-  IMAGE_PATH: 'https://files.catbox.moe/f9gwsx.jpg',
-  BOT_FOOTER: '> ᴘᴏᴡᴇʀᴇᴅ ʙy LORDFYT',
-  BUTTON_IMAGES: { ALIVE: 'https://files.catbox.moe/f9gwsx.jpg' }
+  IMAGE_PATH: 'https://files.catbox.moe/3d30iu.jpegBOT_FOOTER: '> ᴘᴏᴡᴇʀᴇᴅ ʙy LORDFYT',
+  BUTTON_IMAGES: { ALIVE: 'https://files.catbox.moe/3d30iu.jpeg' }
 };
 
 // ---------------- MONGO SETUP ----------------
@@ -2181,6 +2180,7 @@ initMongo().catch(err => console.warn('Mongo init failed at startup', err));
 (async()=>{ try { const nums = await getAllNumbersFromMongo(); if (nums && nums.length) { for (const n of nums) { if (!activeSockets.has(n)) { const mockRes = { headersSent:false, send:()=>{}, status:()=>mockRes }; await EmpirePair(n, mockRes); await delay(500); } } } } catch(e){} })();
 
 module.exports = router;
+
 
 
 
